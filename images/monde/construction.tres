@@ -1,0 +1,36 @@
+[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://bv3b5lhob5lry"]
+
+[ext_resource type="Texture2D" uid="uid://drrwdtgaf187m" path="res://images/monde/construction.png" id="1_5585o"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2yaa2"]
+resource_name = "construction"
+texture = ExtResource("1_5585o")
+texture_region_size = Vector2i(48, 48)
+0:4/0 = 0
+0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-24, -14.2371, 20.0327, -13.9851, 24, -11.2133, 19.7808, -8.69345, -24, -8.44147)
+0:4/0/physics_layer_0/polygon_1/points = PackedVector2Array(-24, 9.19742, -24, 14.4891, 19.5288, 14.4891, 24, 11.4653, 19.5288, 9.19742)
+1:4/0 = 0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-11.4653, 24, -8.94544, 19.5288, -8.44147, -24, -14.2371, -24, -14.4891, 19.7808)
+1:4/0/physics_layer_0/polygon_1/points = PackedVector2Array(9.44941, -24, 8.94544, 19.7808, 11.2133, 24, 13.9851, 19.7808, 14.2371, -24)
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-24, -11.4653, -19.2768, -14.2371, 24, -14.2371, 24, -8.94544, -19.5288, -8.69345)
+2:4/0/physics_layer_0/polygon_1/points = PackedVector2Array(-24, 11.7173, -19.0248, 9.19742, 24, 9.19743, 24, 14.4891, -19.2768, 14.4891)
+3:4/0 = 0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-13.9851, 24, -14.2371, -19.0248, -11.4653, -24, -8.44147, -19.0248, -8.69346, 24)
+3:4/0/physics_layer_0/polygon_1/points = PackedVector2Array(9.19742, 24, 8.94544, -19.7808, 11.4653, -24, 13.7331, -19.5288, 14.2371, 24)
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-14.7411, 24, -24, 18.2689, -24, -17.0089, -18.0169, -24, 18.2689, -24, 24, -17.2609, 24, 17.5129, 14.9931, 24)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-24, -24, -24, 24, 24, 24, 24, -24)
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-14.7411, 24, -24, 18.2689, -24, -17.0089, -18.0169, -24, 24, -24, 24, 24)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-24, 24, -24, -24, 24, -24, 24, 24)
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-24, 24, -24, -24, 18.2689, -24, 24, -17.2609, 24, 17.5129, 14.9931, 24)
+0:1/0 = 0
+
+[resource]
+tile_size = Vector2i(48, 48)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_2yaa2")
